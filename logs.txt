@@ -1,0 +1,25 @@
+2026-11-30 15:49:19,174 - INFO - Sistema Software FJ iniciado.
+2026-11-30 15:49:19,174 - INFO - Cliente C001 registrado correctamente.
+2026-11-30 15:49:19,175 - INFO - Servicio S001 registrado correctamente.
+2026-11-30 15:49:19,176 - INFO - Servicio S002 registrado correctamente.
+2026-11-30 15:49:19,177 - INFO - Servicio S003 registrado correctamente.
+2026-11-30 15:49:19,179 - INFO - Reserva R001 creada correctamente.
+2026-11-30 15:49:19,179 - INFO - Reserva R001 creada.
+2026-11-30 15:49:19,179 - INFO - Finalizó el intento de creación de reserva.
+2026-11-30 15:49:19,179 - INFO - Reserva R001 confirmada.
+2026-11-30 15:49:19,180 - INFO - Finalizó el intento de confirmación de R001.
+2026-11-30 15:49:19,180 - INFO - Reserva R001 procesada correctamente.
+2026-11-30 15:49:19,180 - INFO - Finalizó el intento de procesamiento de R001.
+2026-11-30 15:49:19,180 - ERROR - Error al crear reserva.
+Traceback (most recent call last):
+  File "C:\Users\anama\Downloads\REPOSITORIO\REPOF2\sistema.py", line 107, in crear_reserva
+    cliente = self.buscar_cliente(cliente_id)
+  File "C:\Users\anama\Downloads\REPOSITORIO\REPOF2\sistema.py", line 92, in buscar_cliente
+    raise ErrorValidacion("No se encontró el cliente solicitado.")
+excepciones.ErrorValidacion: No se encontró el cliente solicitado.
+2026-11-30 15:49:19,197 - INFO - Finalizó el intento de creación de reserva.
+2026-11-30 15:49:19,197 - INFO - Reserva R003 creada correctamente.
+2026-11-30 15:49:19,197 - INFO - Reserva R003 creada.
+2026-11-30 15:49:19,197 - INFO - Finalizó el intento de creación de reserva.
+2026-11-30 15:49:19,197 - INFO - Reserva R003 cancelada.
+2026-11-30 15:49:19,197 - INFO - Sistema Software FJ finalizado.
